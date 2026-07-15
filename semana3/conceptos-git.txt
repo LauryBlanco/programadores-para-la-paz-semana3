@@ -1,0 +1,16 @@
+Conceptos básicos de Git:
+
+Repositorio:
+Es el espacio de almacenamiento estructurado donde se guardan todos los archivos, carpetas 
+y el historial completo de cambios de un proyecto. Funciona como una base de datos que 
+registra la evolución del código a lo largo del tiempo, permitiendo recuperar cualquier estado anterior.
+
+Commit:
+Representa una captura o "foto instantánea" del estado de los archivos del proyecto en un momento 
+específico de su desarrollo. Cada commit se guarda de manera permanente en el historial del repositorio 
+con un mensaje descriptivo y un identificador único que asegura su trazabilidad.
+
+Push:
+Es el comando y la acción técnica que se utiliza para transferir y sincronizar todos los commits 
+realizados en el entorno local hacia un servidor remoto como GitHub. Esto permite que los cambios 
+estén disponibles en la nube para compartirlos o trabajar de forma colaborativa.
